@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+.venv*/
+venv/
+build/
+dist/
+.tests/
+.git
+.gitignore
+.vscode
+.idea
+*.log
